@@ -5,12 +5,12 @@
 
   
  * 
-    ### [General Questions]elz
+    ### [General Questions](#1)
 
     
 
     There is also a
-    [Russianentity?version]elz
+    [Russianentity?version](http://www.gap-system.org/ukrgap/FAQ/FAQ.HTM)
     of this set of questions and the answers to them.
     
 
@@ -18,56 +18,56 @@
     
       
  * 
-        [1.1: What is GAP?]elz
+        [1.1: What is GAP?](#1.1)
       
 
 
       
  * 
-        [1.2: What are the requirements for running GAP?]elz
+        [1.2: What are the requirements for running GAP?](#1.2)
       
 
 
       
  * 
-        [1.3: Which skills do I need to use GAP?]elz
+        [1.3: Which skills do I need to use GAP?](#1.3)
       
 
 
       
  * 
-        [1.4: Who wrote GAP?]elz
+        [1.4: Who wrote GAP?](#1.4)
       
 
 
       
  * 
-        [1.5: How is the GAP Web Site organized?]elz
+        [1.5: How is the GAP Web Site organized?](#1.5)
       
 
 
       
  * 
         [1.6: Where do I get your clothes, your Genome analysis software,
-        your diving software, information about your irrigation projects?]elz
+        your diving software, information about your irrigation projects?](#1.6)
       
 
 
       
  * 
-        [1.7: I wrote to you two days ago and I still have not got an answer.]elz
+        [1.7: I wrote to you two days ago and I still have not got an answer.](#1.7)
       
 
 
       
  * 
-        [1.8: How do I cite GAP?]elz
+        [1.8: How do I cite GAP?](#1.8)
       
 
 
       
  * 
-        [1.9: What does all this information GAP prints at startup mean?]elz
+        [1.9: What does all this information GAP prints at startup mean?](#1.9)
       
 
 
@@ -78,41 +78,41 @@
 
   
  * 
-    ### [Obtaining GAP.]elz
+    ### [Obtaining GAP.](#2)
     
       
  * 
-        [2.1: Where can I download GAP]elz?
+        [2.1: Where can I download GAP](#2.1)?
       
 
 
       
  * 
-        [2.2: I cannot FTP that much data. Can I get a CD?]elz
+        [2.2: I cannot FTP that much data. Can I get a CD?](#2.2)
       
 
 
       
  * 
-        [2.3: Are there RPMS or DEB files for Linux?]elz
+        [2.3: Are there RPMS or DEB files for Linux?](#2.3)
       
 
 
       
  * 
-        [2.4: The files do not load properly in my browser.]elz
+        [2.4: The files do not load properly in my browser.](#2.4)
       
 
 
       
  * 
-        [2.5: Can I obtain the algorithm and/or code for some function of GAP?]elz
+        [2.5: Can I obtain the algorithm and/or code for some function of GAP?](#2.5)
       
 
 
        
  * 
-        [2.6: How do I find my way through the GAP Library?]elz
+        [2.6: How do I find my way through the GAP Library?](#2.6)
       
 
 
@@ -123,80 +123,23 @@
 
   
  * 
-    ### [Installation]elz
+    ### [Installation](#3)
     
       
  * 
-        [3.1: How do I install GAP?]elz
+        [3.1: How do I install GAP?](#3.1)
       
 
 
       
  * 
-        [3.2: Where do I find a manual?]elz
+        [3.2: Where do I find a manual?](#3.2)
       
 
 
       
  * 
-        [3.3: The HTML manual does not display properly in my browser.]elz
-      
-
-
-    
-
-  
-
-
-  
- * 
-    ### [Problems on Specific Hardware and Operating Systems]elz (i.a. Windows and Macintosh)
-    
-      
- * 
-        [4.1: Some keys (arrow keys, ^) do not work on Windows.]elz
-      
-
-
-      
- * 
-        [4.2: Cut and Paste do not work on Windows.]elz
-      
-
-
-      
- * 
-        [4.3: The 'gap.bat' file does not start GAP.]elz
-      
-
-
-      
- * 
-        [4.4: Windows complains Out of environment space.]elz
-      
-
-
-      
- * 
-        [4.5: The zoo files are corrupt -- I cannot uncompress them]elz
-      
-
-
-      
- * 
-        [4.6: I cannot compile GAP under Mac OS X]elz
-      
-
-
-      
- * 
-        [4.7: GAP on an AMD64 bit machine]elz
-      
-
-
-      
- * 
-        [4.8: GAP on an Intel Itanium (IA64) machine]elz
+        [3.3: The HTML manual does not display properly in my browser.](#3.3)
       
 
 
@@ -207,49 +150,106 @@
 
   
  * 
-    ### [Usage hints]elz
+    ### [Problems on Specific Hardware and Operating Systems](#4) (i.a. Windows and Macintosh)
+    
+      
+ * 
+        [4.1: Some keys (arrow keys, ^) do not work on Windows.](#4.1)
+      
+
+
+      
+ * 
+        [4.2: Cut and Paste do not work on Windows.](#4.2)
+      
+
+
+      
+ * 
+        [4.3: The 'gap.bat' file does not start GAP.](#4.3)
+      
+
+
+      
+ * 
+        [4.4: Windows complains Out of environment space.](#4.4)
+      
+
+
+      
+ * 
+        [4.5: The zoo files are corrupt -- I cannot uncompress them](#4.5)
+      
+
+
+      
+ * 
+        [4.6: I cannot compile GAP under Mac OS X](#4.6)
+      
+
+
+      
+ * 
+        [4.7: GAP on an AMD64 bit machine](#4.7)
+      
+
+
+      
+ * 
+        [4.8: GAP on an Intel Itanium (IA64) machine](#4.8)
+      
+
+
+    
+
+  
+
+
+  
+ * 
+    ### [Usage hints](#5)
     
      
  * 
        [5.1: How can I customize GAP ?
-       ]elz
+       ](#5.1)
      
 
 
      
  * 
-       [5.2: How can I avoid excessive output?]elz
+       [5.2: How can I avoid excessive output?](#5.2)
      
 
 
      
  * 
-       [5.3: How can I stop excessive output?]elz
+       [5.3: How can I stop excessive output?](#5.3)
      
 
 
      
  * 
-        [5.4: How can I save my GAP input and output?]elz
+        [5.4: How can I save my GAP input and output?](#5.4)
      
 
 
      
  * 
-       [5.5: Can I run GAP remotely?]elz
+       [5.5: Can I run GAP remotely?](#5.5)
      
 
 
      
  * 
-       [5.6: Why should I use the "screen" program?]elz
+       [5.6: Why should I use the "screen" program?](#5.6)
      
 
 
      
  * 
        [5.7:Can I convert a file obtained from the
-       GAP LogTo command into a Latex file?]elz
+       GAP LogTo command into a Latex file?](#5.7)
      
 
 
@@ -257,7 +257,7 @@
  * 
        [5.8: When I use time or Runtime() or
        the profiler to determine how long a piece of GAP
-       code takes, the answers can vary significantly. Why is this?]elz
+       code takes, the answers can vary significantly. Why is this?](#5.8)
      
 
 
@@ -268,23 +268,23 @@
 
   
  * 
-    ### [Complaints]elz
+    ### [Complaints](#6)
     
       
  * 
-        [6.1: I think I found a bug.]elz
+        [6.1: I think I found a bug.](#6.1)
       
 
 
       
  * 
-        [6.2: My calculation does not finish (or GAP runs out of memory).]elz
+        [6.2: My calculation does not finish (or GAP runs out of memory).](#6.2)
       
 
 
       
  * 
-        [6.3: My calculation with matrix groups is slow/runs out of memory.]elz
+        [6.3: My calculation with matrix groups is slow/runs out of memory.](#6.3)
       
 
 
@@ -295,7 +295,7 @@
 
   
  * 
-    ### [Computing with GAP]elz
+    ### [Computing with GAP](#7)
 
 
 
@@ -306,10 +306,10 @@
     
  * 
     [
-    Davidentity?Joyner]elz is collecting a list of frequently asked questions
+    Davidentity?Joyner](http://www.usna.edu/Users/math/wdj/) is collecting a list of frequently asked questions
     about
     [
-    Constructions]elz of various mathematical objects in GAP
+    Constructions](http://www.wdjoyner.org/blog/2015/05/06/basic-gap-constructions/) of various mathematical objects in GAP
     with fully worked out GAP code answering them. This
     collection is specially recommended for newcomers to the system .
     
@@ -322,7 +322,7 @@
     Forum) about mathematical applications of
     GAP together with the corresponding answers. See
     [
-    Someentity?GAPentity?Questions]elz on his home page.
+    Someentity?GAPentity?Questions](http://www.math.colostate.edu/~hulpke/GAPQA/) on his home page.
     
 
 
@@ -335,19 +335,19 @@
     
       
  * 
-        [7.1: How do I perform binary operations on the elements of a group?]elz
+        [7.1: How do I perform binary operations on the elements of a group?](#7.1)
       
 
 
       
  * 
-        [7.2: How do I represent my group in GAP?]elz
+        [7.2: How do I represent my group in GAP?](#7.2)
       
 
 
       
  * 
-        [7.3: Does GAP support additive groups?]elz
+        [7.3: Does GAP support additive groups?](#7.3)
       
 
 
@@ -356,7 +356,7 @@
         [7.4: In many algebra books the quaternion
                              group is a group on 8 distinct symbols
                              {i,j,k,1,-1,-i,-j,-k}. How can I make
-                             GAP use these elements?]elz
+                             GAP use these elements?](#7.4)
       
 
 
@@ -365,52 +365,52 @@
         [7.5: I have a finite presentation for a
                              finite polycyclic group. When I tried to use
                              PcGroupFpGroup() to convert it to a
-                             pc-group, I received an error message.]elz
+                             pc-group, I received an error message.](#7.5)
       
 
 
       
  * 
-        [7.6: How do I get the elements of my group?]elz
+        [7.6: How do I get the elements of my group?](#7.6)
       
 
 
       
  * 
-        [7.7: How do I get the subgroups of my group?]elz
+        [7.7: How do I get the subgroups of my group?](#7.7)
       
 
 
       
  * 
         [7.8: Is GAP suited for studying
-        combinatorial structures and finite permutation groups?]elz
+        combinatorial structures and finite permutation groups?](#7.8)
       
 
 
       
  * 
         [7.9: How can one compute the Schur
-        Multiplier of a finite group by GAP?]elz
+        Multiplier of a finite group by GAP?](#7.9)
       
 
 
       
  * 
         [7.10: How can one use GAP to
-check that given presentation is a nilpotent group of class 2 or not?]elz
+check that given presentation is a nilpotent group of class 2 or not?](#7.10)
       
 
 
       
  * 
-        [7.11: How can one use GAP to "identify" a group?]elz
+        [7.11: How can one use GAP to "identify" a group?](#7.11)
       
 
 
       
  * 
-        [7.12: Can non-isomorphic groups have equal structure descriptions?]elz
+        [7.12: Can non-isomorphic groups have equal structure descriptions?](#7.12)
       
 
 
@@ -421,12 +421,12 @@ check that given presentation is a nilpotent group of class 2 or not?]elz
 
   
  * 
-    ### [ Programming GAP]elz
+    ### [ Programming GAP](#8)
     
       
  * 
         [8.1: Can I call GAP
-                                     functions from another programme]elz?
+                                     functions from another programme](#8.1)?
       
 
 
@@ -434,7 +434,7 @@ check that given presentation is a nilpotent group of class 2 or not?]elz
  * 
         [8.2: Can I make a smaller version of
                                      GAP containing just the
-                                     function(s) I need]elz?
+                                     function(s) I need](#8.2)?
       
 
 
@@ -442,7 +442,7 @@ check that given presentation is a nilpotent group of class 2 or not?]elz
  * 
         [8.3: Where is the  GAP
                                      file editor? How do I save
-                                     GAP programs]elz?
+                                     GAP programs](#8.3)?
       
 
 
@@ -457,14 +457,14 @@ check that given presentation is a nilpotent group of class 2 or not?]elz
 
 
 
-[]elz
+[]
 ### 
   1.General Questions
 
 
 
 
-[]elz
+[]
 #### 
   1.1: What is GAP?
 
@@ -476,17 +476,17 @@ check that given presentation is a nilpotent group of class 2 or not?]elz
 
 
 
-The [Startentity?Page]elz of this web site explains the philosophy of the system.
+The [Startentity?Page](/gap.html) of this web site explains the philosophy of the system.
 Further pages give an
-[Overview]elz of the system and its
+[Overview](/Overview/overview.html) of the system and its
 [
-Mathematicalentity?Capabilities]elz.
+Mathematicalentity?Capabilities](/Overview/Capabilities/capabilities.html).
 
 
 
 
 
-[]elz
+[]
 #### 
   1.2: What are the requirements for running GAP?
 
@@ -494,14 +494,14 @@ Mathematicalentity?Capabilities]elz.
 
   GAP runs on (almost) any flavour of Unix, on Macintoshes
   and on Windows (>94) machines.
-  [Moreentity?details]elz are given in a section
+  [Moreentity?details](/Download/index.html) are given in a section
   of the current download page.
 
 
 
 
 
-[]elz
+[]
 #### 
   1.3: Which skills do I need to use GAP?
 
@@ -517,10 +517,10 @@ You basically need:
   GAP manuals and, if you have questions, to correspond
   with the GAP support group. Note however that there is
   some material available in other languages, e. g.
-  [Russian]elz and
-  [Portuguese]elz.
+  [Russian](http://www.gap-system.org/ukrgap/) and
+  [Portuguese](http://www.fc.up.pt/cmup/monograph/gap-notas.pdf).
   (There are also foreign language links on the
-  [teaching]elz
+  [teaching](http://www.gap-system.org/Doc/Teaching/teaching.html)
   webpage.)
   
 
@@ -556,8 +556,8 @@ You basically need:
   how to download and install programs on your computer. We provide
   helpful instructions how to do this with GAP, see
   [
-  Obtainingentity?GAP]elz and
-  [Installation]elz.
+  Obtainingentity?GAP](/Faq/faq.html#2) and
+  [Installation](/Faq/faq.html#3).
   
 
   
@@ -578,7 +578,7 @@ You basically need:
 
 
 
-[]elz
+[]
 #### 
   1.4: Who wrote GAP?
 
@@ -586,7 +586,7 @@ You basically need:
 
   You can find an overview on all
   [
-  people]elzentity?involvedentity?inentity?theentity?developmententity?ofentity?GAP.
+  people](/Contacts/People/people.html)entity?involvedentity?inentity?theentity?developmententity?ofentity?GAP.
 
 
 
@@ -594,13 +594,13 @@ You basically need:
   We have kept a few documents marking steps of its development of
   GAP that you can access via the page
   [
-  Someentity?Historyentity?ofentity?GAP]elz.
+  Someentity?Historyentity?ofentity?GAP](/Doc/History/history.html).
 
 
 
 
 
-[]elz
+[]
 #### 
   1.5: How is the GAP Web Site organized?
 
@@ -611,7 +611,7 @@ You basically need:
   definite place, a spanning tree (Navigation Tree) for this graph has
   been (arbitrarily, but reasonably logically) defined, the main branches
   representing different aspects of GAP. The
-  [Sitemap]elz depicts the main branches of that
+  [Sitemap](/sitemap.html) depicts the main branches of that
   tree.  Note that there are many edges not belonging to the spanning tree.
   
   At the top of the left hand bar of each page you find a link to the Sitemap,
@@ -637,13 +637,13 @@ You basically need:
   this, so that our links to such pages will not work any longer. If you
   notice such a case, or have other criticism of the web site or
   suggestions for its improvement please inform us by a letter to
-  [support@gap-system.org]elz.
+  [support@gap-system.org](mailto:support@gap-system.org).
 
 
 
 
 
-[]elz
+[]
 #### 
   1.6: Where do I get your clothes, your Genome analysis software, your
   diving software, information about your irrigation project?
@@ -656,19 +656,19 @@ You basically need:
   different meanings which apparently leads to some confusion. We don't
   produce clothing etc. and cannot help you with information about these
   other 'GAP's. A good idea might be to use a
-  [searchentity?engine]elz
+  [searchentity?engine](http://www.google.com)
   to look for other occurrences of 'GAP'.
   Probably you can also find information at
-  [www.gapinc.com]elz or
-  [staden.sourceforge.net]elz or
-  [www.gap.org.uk]elz or
-  [www.gap.gov.tr]elz and so on.
+  [www.gapinc.com](http://www.gapinc.com) or
+  [staden.sourceforge.net](http://staden.sourceforge.net) or
+  [www.gap.org.uk](http://www.gap.org.uk) or
+  [www.gap.gov.tr](http://www.gap.gov.tr) and so on.
 
 
 
 
 
-[]elz
+[]
 #### 
   1.7: I wrote to you two days ago and I still have not got an answer.
 
@@ -684,19 +684,19 @@ You basically need:
 
 
 
-[]elz
+[]
 #### 
   1.8: How do I cite GAP ?
 
 
 
-  To cite GAP, please see the [Citing GAP]elz webpage.
+  To cite GAP, please see the [Citing GAP](/Contacts/cite.html) webpage.
 
 
 
 
 
-[]elz
+[]
 #### 
   1.9: What does all this information GAP prints at startup mean?
 
@@ -715,19 +715,19 @@ Components:  small 2.1, small2 2.0, small3 2.0, small4 1.0, small5 1.0,
 
 
 where "small..." and "id..." refer to the various components of the GAP
-[Small Groups Library]elz,
+[Small Groups Library](http://www.gap-system.org/Packages/sgl.html),
 and those starting from "small" provide group
 databases  (accessible via "AllSmallGroups", "SmallGroup" functions),
 while ones starting  from "id" provide identification of small groups
 (via "IdGroup" function). Then, "trans" and "prim" are libraries of
-[transitive]elz and
-[primitive]elz permutation groups.
+[transitive](http://www.gap-system.org/Datalib/trans.html) and
+[primitive](http://www.gap-system.org/Datalib/prim.html) permutation groups.
 
 
 
 
  Furthermore, this is followed by a list of loaded
-[packages]elz:
+[packages](http://www.gap-system.org/Packages/packages.html):
 
 
 
@@ -741,7 +741,7 @@ Packages:    AClib 1.1, Polycyclic 2.6, Alnuth 2.2.5, AutPGrp 1.4, nq 2.2,
 
 which may vary from another user's GAP installation. The TomLib standing
 here is the name for the library of
-[tables of marks]elz.
+[tables of marks](http://www.gap-system.org/Datalib/tom.html).
 
 
 
@@ -749,9 +749,9 @@ here is the name for the library of
 Note that some packages may essentially extend GAP system, so it is
 recommended  to install not only the core GAP system archive, but also a
 merged archive of all currently redistributed GAP
-(see [packages]elz).
+(see [packages](http://www.gap-system.org/Packages/packages.html)).
 Some packages may need additional compilation to get them working, as explained in
-the [ Installation Instructions]elz.
+the [ Installation Instructions](http://www.gap-system.org/Download/install.html).
 
 
 
@@ -759,27 +759,27 @@ the [ Installation Instructions]elz.
 
 
 
-[]elz
+[]
 ### 
   2. Obtaining GAP
 
 
 
 
-[]elz
+[]
 #### 
   2.1: Where can I download GAP?
 
 
 
   You can download GAP as described on the page
-  [Downloadentity?GAP]elz.
+  [Downloadentity?GAP](/Download/index.html).
 
 
 
 
 
-[]elz
+[]
 #### 
   2.2: I cannot FTP that much data. Can I get a CD?
 
@@ -793,7 +793,7 @@ the [ Installation Instructions]elz.
 
 
 
-[]elz
+[]
 #### 
   2.3: Are there RPMS or DEB files for Linux?
 
@@ -804,13 +804,13 @@ the [ Installation Instructions]elz.
   far we have not been able to find the manpower to prepare these. Since
   some time the core system of GAP (without most packages)
   is contained in the  unstable  branch of
-  [Debian]elz.
+  [Debian](http://www.debian.org).
 
 
 
 
 
-[]elz
+[]
 #### 
   2.4: The files do not load properly in my browser.
 
@@ -824,7 +824,7 @@ the [ Installation Instructions]elz.
 
 
 
-[]elz
+[]
 #### 
   2.5: Can I obtain the algorithm and/or code for some function of
   GAP?
@@ -841,20 +841,20 @@ You can use tools such as 'grep' to search for the code.
 
 
 
-Also the [answerentity?toentity?FAQentity?2.6]elz may be helpful.
+Also the [answerentity?toentity?FAQentity?2.6](#2.6) may be helpful.
 
 
 
 
 
-[]elz
+[]
 #### 
   2.6: How do I find my way through the GAP Library?
 
 
 
-[The following text]elz, adapted from  a
-[talk]elz
+[The following text](/Doc/Talks/linz99.html#Library), adapted from  a
+[talk](/Doc/Talks/l_ah_lib.pdf)
 by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
@@ -862,27 +862,27 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 
-[]elz
+[]
 ### 
   3. Installation
 
 
 
 
-[]elz
+[]
 #### 
   3.1: How do I install GAP?
 
 
 
   See the
-  [downloadentity?pages]elz.
+  [downloadentity?pages](/Download/index.html).
 
 
 
 
 
-[]elz
+[]
 #### 
   3.2: Where do I find a manual?
 
@@ -906,7 +906,7 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
   pdf files (depending on the version you installed you might need
   to get some additional files), the htm subdirectory contains an
   HTML version. You can also read the manual using the Web page
-  [Manuals]elz.
+  [Manuals](/Doc/manuals.html).
 
 
 
@@ -918,7 +918,7 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 
-[]elz
+[]
 #### 
   3.3: The HTML manual does not display properly in my browser.
 
@@ -935,7 +935,7 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 
-[]elz
+[]
 ### 
   4. Problems on Specific Hardware and Operating Systems (i.a. Windows
   and Macintosh)
@@ -943,14 +943,14 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 
-[]elz
+[]
 #### 
   4.1: Some keys (arrow keys, ^) do not work on Windows.
 
 
 
   What happens is that the Windows keyboard driver (or the keyboard scan
-  routine in the [CYGWIN]elz
+  routine in the [CYGWIN](http://sources.redhat.com/cygwin/)
   library we use to build the Windows binary) do not send proper keycodes
   to GAP. (This can depend on the version of Windows you
   are using.)
@@ -974,7 +974,7 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 
-[]elz
+[]
 #### 
   4.2: Cut and Paste do not work on Windows 95.
 
@@ -1021,20 +1021,20 @@ by Alexander Hulpke at a Summer School at Linz in 1999, may be helpful.
 
 
 ## 
-  [Anentity?Alternativeentity?Shell]elz
+  [Anentity?Alternativeentity?Shell]
 
 
 
 Optional:
 A nicer user interface to GAP is available by using the
-[rxvt]elz
+[rxvt](http://www.rxvt.org)
 shell via C:\gap4r4\bin\gaprxvt.bat, instead of the
 DOS-emulation window. (But note that the GAP Group cannot
 provide any support for this shell.)
 
 
 ## 
-  [Setting an icon]elz
+  [Setting an icon]
 
 
 
@@ -1080,7 +1080,7 @@ provide any support for this shell.)
 
 
 
-[]elz
+[]
 #### 
   4.3: The 'gap.bat' file does not start GAP.
 
@@ -1096,7 +1096,7 @@ provide any support for this shell.)
 
 
 
-[]elz
+[]
 #### 
   4.4: Windows complains Out of environment space.
 
@@ -1111,7 +1111,7 @@ provide any support for this shell.)
 
 
 
-[]elz
+[]
 #### 
   4.5: The zoo files are corrupt -- I cannot uncompress them.
 
@@ -1124,29 +1124,29 @@ provide any support for this shell.)
 
 
 See question
-[2.4: Theentity?filesentity?doentity?notentity?loadentity?properlyentity?inentity?myentity?browser]elz.
+[2.4: Theentity?filesentity?doentity?notentity?loadentity?properlyentity?inentity?myentity?browser](#2.4).
 
 
 
 
 
-[]elz
+[]
 #### 
   4.6: I cannot compile GAP under OS X
 
 
 
 You might need to install the
-[Apple developer tools]elz first. See
+[Apple developer tools](https://developer.apple.com/xcode/) first. See
 [
-GAPentity?underentity?Macentity?OSentity?X]elz
+GAPentity?underentity?Macentity?OSentity?X](http://www.math.colostate.edu/~hulpke/osx)
 for details.
 
 
 
 
 
-[]elz
+[]
 #### 
   4.7: Running GAP on an AMD64 bit machine
 
@@ -1291,7 +1291,7 @@ amd64: totalentity?entity?entity?191640entity?entity?entity?45861
 
 
 
-[]elz
+[]
 #### 
   4.8: Running GAP on an Intel Itanium (IA64) machine
 
@@ -1318,22 +1318,22 @@ not preserved.
 
  New! (Feb. 2008)
 An [experimental
-patch]elz is available, which appears to solve this problem. Itanium users
+patch](ftp://ftp.gap-system.org/pub/gap/gap4/itanium/patch-gap4r4p10-itanium-2.tgz) is available, which appears to solve this problem. Itanium users
 are encouraged to try this patch and
-[let us know]elz how they get on.
+[let us know](mailto:support@gap-system.org) how they get on.
 
 
 
 
 
-[]elz
+[]
 ### 
   5. Usage hints
 
 
 
 
-[]elz
+[]
 #### 
   5.1: How can I customise GAP?
 
@@ -1372,7 +1372,7 @@ from the GAP Reference Manual for the transitional arrangements.
 
 
 
-[]elz
+[]
 #### 
   5.2: How can I avoid excessive output?
 
@@ -1395,7 +1395,7 @@ from overloading.
 
 
 
-[]elz
+[]
 #### 
   5.3: How can I stop excessive output?
 
@@ -1417,7 +1417,7 @@ further output, so you should use this measure carefully.
 
 
 
-[]elz
+[]
 #### 
   5.4: How can I save my GAP input and output?
 
@@ -1468,7 +1468,7 @@ information on this and related commands.
 
 
 
-[]elz
+[]
 #### 
   5.5: Can I run GAP remotely?
 
@@ -1476,7 +1476,7 @@ information on this and related commands.
 
 
    It is possible to run GAP remotely. Usually this can be done via an
-   ssh connection. (On Windows one can use, e.g., [PuTTY]elz.)
+   ssh connection. (On Windows one can use, e.g., [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/).)
 
 
 
@@ -1488,7 +1488,7 @@ information on this and related commands.
 
 
 
-[]elz
+[]
 #### 
   5.6: Why should I use the "screen" program?
 
@@ -1509,7 +1509,7 @@ information on this and related commands.
 It  is  likely  that screen is already installed on your server - just
 type  'screen'  to check this.
 (Otherwise look
-[here]elz to get
+[here](http://www.gnu.org/software/screen/screen.html) to get
 it, or on Linux install the 'screen' package from your distribution.)
 If so, it will be launched and you will
 see its welcome message. Now you are able to work just as usual, but
@@ -1526,7 +1526,7 @@ example, type 'man screen').
 
 
 
-[]elz
+[]
 #### 
   5.7:Can I convert a file  obtained from the GAP  LogTo
   command into a Latex file?
@@ -1543,7 +1543,7 @@ You must have the python binary installed in \usr\bin
 (on a linux/unix setup). However, if you have the windows version
 of python then it presumably works with some editing. The file
 with an example in on David Joyner's webpage
-[GAPentity?Stuff]elz,
+[GAPentity?Stuff](http://www.usna.edu/Users/math/wdj/gap/),
 if you are interested."
 
 
@@ -1551,7 +1551,7 @@ if you are interested."
 
 
 
-[]elz
+[]
 #### 
   5.8: When I use time or Runtime() or the profiler to determine how long
   a piece of GAP code takes, the answers
@@ -1617,10 +1617,10 @@ variables is significantly slower than local ones.
 
 
 As described on the page
-[Packages/Contrib/contrib.html]elz
+[Packages/Contrib/contrib.html](/Packages/Contrib/contrib.html)
 there are links
-[timers.g]elz and
-[README.timers]elz
+[timers.g]({{deposit4dir}}gap/timers.g) and
+[README.timers]({{deposit4dir}}gap/README.timers)
 to files containing and describing simple GAP
 routines useful for measuring the run-time of GAP
 operations which are too fast for the built-in methods of measurement.
@@ -1630,14 +1630,14 @@ operations which are too fast for the built-in methods of measurement.
 
 
 
-[]elz
+[]
 ### 
   6. Complaints
 
 
 
 
-[]elz
+[]
 #### 
   6.1: I think I found a bug.
 
@@ -1650,14 +1650,14 @@ operations which are too fast for the built-in methods of measurement.
   part of their research, we would like to ask you to make sure that the
   problem that you encountered really is a bug and that you are giving us
   sufficient information to deal with it: please read the page
-  [GAPentity?Trouble]elz
+  [GAPentity?Trouble](/Contacts/trouble.html)
   before sending us a bug report.
 
 
 
 
 
-[]elz
+[]
 #### 
   6.2: My calculation does not finish (or GAP runs out of
   memory).
@@ -1773,7 +1773,7 @@ A few approaches for this are:
   
  * 
    Does your computation use mutable lists when
-[immutable]elz lists might be better?
+[immutable] lists might be better?
    
 
      In some cases, this can slow down your computation so much
@@ -1835,7 +1835,7 @@ This example point to an important consequence: lookup in b is much faster
 than searching in a, since, as b is known to be sorted, binary search is used
 for the lookup.  An amusing instance of a painful learning experience in the
 subject appears in the Forum thread starting in
-[http://mail.gap-system.org/pipermail/forum/2008/002169.html]elz.
+[http://mail.gap-system.org/pipermail/forum/2008/002169.html](http://mail.gap-system.org/pipermail/forum/2008/002169.html).
 
 
 
@@ -1846,7 +1846,7 @@ subject appears in the Forum thread starting in
 
 
 
-[]elz
+[]
 #### 
   6.3: My calculation with matrix groups is slow/runs out of memory.
 
@@ -1894,14 +1894,14 @@ of the GAP reference manual) to build the permutation representation.
 
 
 
-[]elz
+[]
 ### 
   7. Computing with GAP
 
 
 
 
-[]elz
+[]
 #### 
   7.1: How do I perform binary operations on the elements of a group?
 
@@ -1940,7 +1940,7 @@ symbol * for the group multiplication.
 
 
 
-[]elz
+[]
 #### 
   7.2: How do I represent my group in GAP?
 
@@ -1969,7 +1969,7 @@ symbol * for the group multiplication.
   For groups given by structural information, the construction can be much
   harder. There are a few general product constructions (direct and
   semidirect product for example). The
-  [Issacentity?2000]elz
+  [Issacentity?2000](/Doc/Talks/talks.html)
   tutorial gives some examples of constructing groups.
 
 
@@ -2049,7 +2049,7 @@ PreImage.
 
 
 
-[]elz
+[]
 #### 
   7.3:  Does   GAP  support  additive groups?
 
@@ -2171,7 +2171,7 @@ gap> Size(s);
 
 
 
-[]elz
+[]
 #### 
   7.4: In many algebra books the quaternion group is  a group on
   8 distinct symbols {i,j,k,1,-1,-i,-j,-k}. How can I make
@@ -2277,7 +2277,7 @@ constructing the group.
 
 
 
-[]elz
+[]
 #### 
   7.5:  I have a finite presentation for a finite polycyclic group. When
   I tried to use PcGroupFpGroup() to convert it to a pc-group,
@@ -2519,7 +2519,7 @@ gap>  DisplayPcpGroup( PcGroupToPcpGroup(h) );
 
 
 
-[]elz
+[]
 #### 
   7.6: How do I get the elements of my group?
 
@@ -2534,7 +2534,7 @@ gap>  DisplayPcpGroup( PcGroupToPcpGroup(h) );
 
 
 
-[]elz
+[]
 #### 
   7.7: How do I get the subgroups of my group?
 
@@ -2585,7 +2585,7 @@ or pc group (using name #(struct:location 2035 26 68892) #(struct:location 2035 
 
 
 
-[]elz
+[]
 #### 
   7.8: Is GAP suited for studying combinatorial structures
   and finite permutation groups?
@@ -2600,7 +2600,7 @@ in an answer to a letter to 'gap-support'
 is the investigation of the automorphism group of a graph whose
 vertices are the cards of a card game called
 [
-Duo]elz with edges between any two cards that 'fit together'.
+Duo](http://www.ehow.com/way_5207905_directions-duo-card-game.html) with edges between any two cards that 'fit together'.
 
 
 
@@ -2622,7 +2622,7 @@ with (blue, triangle, 4). Two jokers never fit together.
 Although this may look a bit complicate, formulating it in the
 GAP language is quite easy. For constructing the graph
 we use the GAP package
-[GRAPE]elz by Leonard Soicher:
+[GRAPE](/Packages/grape.html) by Leonard Soicher:
 
 
 
@@ -2746,7 +2746,7 @@ gap> phi := IsomorphismGroups(G,W);   # A concrete isomorphism.
 
 
 
-[]elz
+[]
 #### 
   7.9: How can one compute the Schur Multiplier of a finite group by
   GAP?
@@ -2759,7 +2759,7 @@ Derek Holt answered:
 
 
 One possibility is to use the package
-[cohomolo]elz.
+[cohomolo](/Packages/cohomolo.html).
 You first have to follow the instructions in the package directory to
 compile the external programs.
 
@@ -2811,13 +2811,13 @@ external C programs, and it is only possible to use it under Unix or Linux."
 
 However in a further
 [
-letter]elz   Dima Pasechnik added:
+letter](http://mail.gap-system.org/pipermail/forum/2004/000926.html)   Dima Pasechnik added:
 
 
 
 
 In Fact  "cohomolo" also runs seemingly OK on Windows with Cygwin
-([http://www.cygwin.com]elz).
+([http://www.cygwin.com](http://www.cygwin.com)).
 Note however that there are a couple of very minor changes in the installation
 procedure of the package.
 
@@ -2861,7 +2861,7 @@ corresponding times were 6 and 80 seconds respectively).
 
 
 
-[]elz
+[]
 #### 
   7.10: "Is it possible using GAP to check that a given presentation defines a
 nilpotent group of class 2 or not?"
@@ -3114,7 +3114,7 @@ the reader.
 
 
 
-[]elz
+[]
 #### 
   7.11: How do I use GAP to "identify" a given group?
 
@@ -3317,7 +3317,7 @@ S (1 gens, size 3)
 
 
 
-[]elz
+[]
 #### 
   7.12: Can non-isomorphic groups have equal structure descriptions?
 
@@ -3339,7 +3339,7 @@ provides an "informal" overview of the structure of a group, which is a useful
 first view for small groups. More sophisticated functions in the same area include:
 name #(struct:location 2692 7 91496) #(struct:location 2692 34 91523) manual Reference: IdGroupIdGroup; the
 StandardPresentation
-function of the [ANUPQ package]elz and
+function of the [ANUPQ package](/Packages/anupq.html) and
 name #(struct:location 2695 7 91651) #(struct:location 2695 44 91688) manual Reference: IsomorphismGroupsIsomorphismGroups,
 each of which is described in the appropriate manual.
 
@@ -3347,14 +3347,14 @@ each of which is described in the appropriate manual.
 
 
 
-[]elz
+[]
 ### 
   8. Programming GAP
 
 
 
 
-[]elz
+[]
 #### 
   8.1: Can I call GAP functions from another programme?
 
@@ -3381,7 +3381,7 @@ down this route.
 
 
 Relatively recently, some of the SAGE developers have produced
-[libGAP]elz, which allows
+[libGAP](http://bitbucket.org/vbraun/libgap), which allows
 the entire GAP system to be embedded as a C library. One still can’t
 embed individual functions by themselves though and the first call to
 libGAP still has to invoke the full GAP start-up sequence.
@@ -3391,14 +3391,14 @@ libGAP still has to invoke the full GAP start-up sequence.
 
 Alternatively, there are a number of ways of running GAP as a server
 process and calling it from C of C++ programs. See the
-[SCSCP package]elz for the GAP side.
+[SCSCP package](../Packages/scscp.html) for the GAP side.
 There are several C and C++ libraries that implement the client side.
 
 
 
 
 
-[]elz
+[]
 #### 
   8.2: Can I make a smaller version of GAP containing
   just the function(s) I need?
@@ -3445,7 +3445,7 @@ Some experiment may be needed.
 
 
 
-[]elz
+[]
 #### 
   8.3:  Where is the  GAP file editor? How do I save
   GAP programs?
@@ -3454,7 +3454,7 @@ Some experiment may be needed.
 
 GAP programs are simple text files, and you can edit them with
 any text editor. In addition to the vim GAP mode (see 'etc' directory of the
-GAP installation) and the  [GAP mode for emacs]elz,
+GAP installation) and the  [GAP mode for emacs](../Packages/Contrib/emacs.html),
 there are several more editors which may support GAP syntax highlighting and
 other features:
 
@@ -3464,8 +3464,8 @@ other features:
  * 
 
 
-[Atom]elz, with the
-[language-gap]elz
+[Atom](https://atom.io/), with the
+[language-gap](https://atom.io/packages/language-gap)
 package by name #(struct:location 2804 18 96169) #(struct:location 2804 42 96193) person Chris Jeffersonname #(struct:location 2804 43 96194) #(struct:location 2804 59 96210) data name_link.
 
 
@@ -3477,8 +3477,8 @@ package by name #(struct:location 2804 18 96169) #(struct:location 2804 42 96193
  * 
 
 
-[Afae]elz,
-a general purpose code editor for [Eclipse]elz (out-of-box)
+[Afae](http://robrohan.com/projects/afae),
+a general purpose code editor for [Eclipse](http://www.eclipse.org/Eclipse) (out-of-box)
 
 
 
@@ -3489,13 +3489,13 @@ a general purpose code editor for [Eclipse]elz (out-of-box)
  * 
 
 
-[BBEdit]elz and
-[TextWrangler]elz
+[BBEdit](http://www.barebones.com/products/bbedit/index.shtml) and
+[TextWrangler](http://www.barebones.com/products/textwrangler/)
 (see below), using the
-[syntax highlighting module]elz
+[syntax highlighting module](http://dev.quendi.de/gap/GAPLanguageModule.plist)
 by name #(struct:location 2821 10 96686) #(struct:location 2821 27 96703) person Max Hornname #(struct:location 2821 28 96704) #(struct:location 2821 44 96720) data name_link. To install it for TextWrangler,
 first quit from the editor, then download the file
-[GAPLanguageModule.plist]elz
+[GAPLanguageModule.plist](http://dev.quendi.de/gap/GAPLanguageModule.plist)
 and place it in the directory
 
 ~/Library/Application Support/TextWrangler/Language Modules
@@ -3511,7 +3511,7 @@ You will have to create this directory if it does not exist.
  * 
 
 
-[jEdit]elz (exact configuration to be documented soon)
+[jEdit](http://www.jedit.org/) (exact configuration to be documented soon)
 
 
 
@@ -3522,7 +3522,7 @@ You will have to create this directory if it does not exist.
  * 
 
 
-[Kate]elz (out-of-box)
+[Kate](http://kate-editor.org/) (out-of-box)
 
 
 
@@ -3533,10 +3533,10 @@ You will have to create this directory if it does not exist.
  * 
 
 
-[Notepad++]elz for Windows, using
-[syntax highlighting module]elz
+[Notepad++](https://notepad-plus-plus.org/) for Windows, using
+[syntax highlighting module](http://dev.quendi.de/gap/gap.xml)
 by name #(struct:location 2848 10 97421) #(struct:location 2848 27 97438) person Max Hornname #(struct:location 2848 28 97439) #(struct:location 2848 44 97455) data name_link). To install, download the
-[gap.xml]elz, then select
+[gap.xml](http://dev.quendi.de/gap/gap.xml), then select
 "Define your language..." from the "Language" menu in Notepad++.
 In the resulting dialog, click the "Import..." button.
 This opens a file selector dialog, with which you should point to
@@ -3551,8 +3551,8 @@ the gap.xml file. After that close the "User Defined Language" dialog.
  * 
 
 
-[PsPAD]elz for Windows (out-of-box; see also the alternative
-[GAP.INI]elz
+[PsPAD](http://www.pspad.com/) for Windows (out-of-box; see also the alternative
+[GAP.INI](https://gist.github.com/alex-konovalov/68cea8bd9332a06e08b1#file-gap-ini)
 file by name #(struct:location 2861 15 98033) #(struct:location 2861 43 98061) person Alexander Konovalovname #(struct:location 2861 44 98062) #(struct:location 2861 60 98078) data name_link)
 
 
@@ -3564,8 +3564,8 @@ file by name #(struct:location 2861 15 98033) #(struct:location 2861 43 98061) p
  * 
 
 
-[Smultron]elz for Mac OS X, using
-[syntax highlighting module]elz
+[Smultron](http://www.peterborgapps.com/smultron/) for Mac OS X, using
+[syntax highlighting module](https://gist.github.com/alex-konovalov/9a71271870728a448982#file-gap-plist)
 by name #(struct:location 2869 10 98311) #(struct:location 2869 38 98339) person Alexander Konovalovname #(struct:location 2869 39 98340) #(struct:location 2869 55 98356) data name_link)
 
 
